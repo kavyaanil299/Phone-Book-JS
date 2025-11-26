@@ -1,0 +1,63 @@
+body {
+font-family: Arial, sans-serif;
+background: #f4f4f4;
+padding: 20px;
+}
+
+
+h1, h2 {
+color: #333;
+}
+
+
+.form-container, .search-box {
+background: white;
+padding: 20px;
+margin-bottom: 20px;
+border-radius: 8px;
+box-shadow: 0 0 5px rgba(0,0,0,0.1);
+}
+
+
+input {
+padding: 10px;
+margin: 5px;
+width: 200px;
+}
+
+
+button {
+padding: 10px 15px;
+background: #007bff;
+border: none;
+color: white;
+cursor: pointer;
+border-radius: 5px;
+}
+
+
+button:hover {
+background: #0056b3;
+}
+
+
+#contactList li {
+background: #fff;
+padding: 10px;
+margin: 5px 0;
+border-radius: 5px;
+display: flex;
+justify-content: space-between;
+align-items: center;
+}
+
+
+.actions button {
+margin-left: 5px;
+background: #28a745;
+}
+
+
+.actions .delete-btn {
+background: #dc3545;
+}
